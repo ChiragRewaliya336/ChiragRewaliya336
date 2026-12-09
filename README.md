@@ -61,11 +61,10 @@
 
 ## CURRENTLY LEARNING
 
-- Data Structures & Algorithms with Java
-- Python programming and automation
-- Backend development
-- Database management
-- Problem solving
+- **DSA with Java** — building strong problem-solving and data-structure fundamentals.
+- **AI & Machine Learning with Python** — strengthening Python and learning the foundations of AI/ML.
+- Web development — building and improving practical frontend projects.
+- Database management and problem solving
 
 ---
 
