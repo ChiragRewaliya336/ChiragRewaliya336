@@ -37,7 +37,6 @@
 ![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-111111?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 **Database & Tools**
 
@@ -56,6 +55,7 @@
 | [Jarvis-Agent](https://github.com/ChiragRewaliya336/Jarvis-Agent) | Python voice assistant for voice commands, speech, websites, and music. | Python |
 | [Campus Academic Resource Management](https://github.com/ChiragRewaliya336/Campus-Acadmic-Resource-Managament) | Web project for organizing academic resources. | HTML, CSS, JavaScript, Node.js, MySQL |
 | [Java DSA Learning](https://github.com/ChiragRewaliya336/Java-Dsa-Learning) | Java practice programs and Data Structures & Algorithms learning. | Java |
+| [Web Projects](https://github.com/ChiragRewaliya336/Web-projects) | Collection of frontend web development projects and practice work. | HTML, CSS, JavaScript |
 
 ---
 
@@ -84,6 +84,7 @@
 ## CONNECT
 
 [![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChiragRewaliya336)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chiragrewaliya030306/)
 
 <div align="center">
 
