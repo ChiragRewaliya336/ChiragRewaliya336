@@ -73,9 +73,9 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ChiragRewaliya336&show_icons=true&hide_border=true&bg_color=00000000&title_color=eeeeee&text_color=aaaaaa&icon_color=eeeeee" alt="GitHub statistics" />
+<img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChiragRewaliya336&layout=compact&hide_border=true&bg_color=00000000&title_color=eeeeee&text_color=aaaaaa" alt="Most used languages" />
+<img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
 
 </div>
 
