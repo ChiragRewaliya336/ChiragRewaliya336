@@ -73,9 +73,9 @@
 
 <div align="center">
 
-<img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+<img height="165" src="https://raw.githubusercontent.com/ChiragRewaliya336/ChiragRewaliya336/main/profile/stats.svg" alt="GitHub statistics" />
 
-<img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
+<img height="165" src="https://raw.githubusercontent.com/ChiragRewaliya336/ChiragRewaliya336/main/profile/top-langs.svg" alt="Most used languages" />
 
 </div>
 
