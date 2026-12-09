@@ -1,6 +1,12 @@
 name: Update GitHub Overview Cards
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/update-profile-cards.yml"
   schedule:
     - cron: "0 3 * * *"
   workflow_dispatch:
