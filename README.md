@@ -83,7 +83,7 @@
 ## CONNECT
 
 [![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChiragRewaliya336)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chiragrewaliya030306/)
+<img src="https://cdn.simpleicons.org/linkedin/eeeeee" height="18" alt="LinkedIn logo" /> [LinkedIn](https://www.linkedin.com/in/chiragrewaliya030306/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/gZPNFF77K6/)
 
 <div align="center">
