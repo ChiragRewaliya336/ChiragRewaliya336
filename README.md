@@ -91,3 +91,7 @@
 *“Consistency beats intensity. Keep learning, keep building.”*
 
 </div>
+
+<div align="center">
+  <img src="./footer-wave.svg" width="100%" alt="Animated monochrome wave footer" />
+</div>
