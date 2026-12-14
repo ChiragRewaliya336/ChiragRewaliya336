@@ -88,7 +88,7 @@
 
 <div align="center">
 
-*“Consistency beats intensity. Keep learning, keep building.”*
+<h2><em>“Consistency beats intensity. Keep learning, keep building.”</em></h2>
 
 </div>
 
