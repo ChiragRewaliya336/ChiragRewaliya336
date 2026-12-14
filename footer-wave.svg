@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <rect width="1200" height="220" fill="#0D1117"/>
+  <path fill="#30363D" opacity=".9">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 95 C180 145 300 45 480 95 S780 145 960 95 S1140 45 1200 80 V220 H0 Z;
+              M0 115 C180 65 300 165 480 115 S780 65 960 115 S1140 165 1200 130 V220 H0 Z;
+              M0 95 C180 145 300 45 480 95 S780 145 960 95 S1140 45 1200 80 V220 H0 Z"/>
+  </path>
+  <path fill="#8B949E" opacity=".72">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 135 C180 185 300 85 480 135 S780 185 960 135 S1140 85 1200 120 V220 H0 Z;
+              M0 155 C180 105 300 205 480 155 S780 105 960 155 S1140 205 1200 170 V220 H0 Z;
+              M0 135 C180 185 300 85 480 135 S780 185 960 135 S1140 85 1200 120 V220 H0 Z"/>
+  </path>
+  <path fill="#F0F6FC" opacity=".92">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite"
+      values="M0 175 C180 215 300 135 480 175 S780 215 960 175 S1140 135 1200 165 V220 H0 Z;
+              M0 185 C180 145 300 225 480 185 S780 145 960 185 S1140 225 1200 195 V220 H0 Z;
+              M0 175 C180 215 300 135 480 175 S780 215 960 175 S1140 135 1200 165 V220 H0 Z"/>
+  </path>
+</svg>
