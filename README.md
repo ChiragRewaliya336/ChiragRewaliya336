@@ -53,6 +53,7 @@
 |:--|:--|:--|
 | [CodeShade](https://github.com/ChiragRewaliya336/CodeShade) | Chrome extension with customizable themes for LeetCode. | JavaScript, HTML, CSS |
 | [Jarvis-Agent](https://github.com/ChiragRewaliya336/Jarvis-Agent) | Python voice assistant for voice commands, speech, websites, and music. | Python |
+| [Auto-AI-Reply-Bot](https://github.com/ChiragRewaliya336/Auto-AI-Reply-Bot) | AI-powered WhatsApp reply automation using conversation context. | Python, PyAutoGUI, Groq AI |
 | [Campus Academic Resource Management](https://github.com/ChiragRewaliya336/Campus-Acadmic-Resource-Managament) | Web project for organizing academic resources. | HTML, CSS, JavaScript, Node.js, MySQL |
 | [Java DSA Learning](https://github.com/ChiragRewaliya336/Java-Dsa-Learning) | Java practice programs and Data Structures & Algorithms learning. | Java |
 | [Web Projects](https://github.com/ChiragRewaliya336/Web-projects) | Collection of frontend web development projects and practice work. | HTML, CSS, JavaScript |
